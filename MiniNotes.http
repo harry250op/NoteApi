@@ -1,0 +1,6 @@
+@MiniNotes_HostAddress = http://localhost:5078
+
+GET {{MiniNotes_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
